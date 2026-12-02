@@ -1,4 +1,4 @@
-# Molecular Characterization of a *brown* (*bw*) Mutant Allele in *Drosophila melanogaster*
+# Molecular Characterization of the *brown* (*bw*) Mutant Allele in *Drosophila melanogaster*
 
 **Author:** Mohammed Moaz Elsayad  
 **Course:** BIOL 4324 (Bioinformatics)  
