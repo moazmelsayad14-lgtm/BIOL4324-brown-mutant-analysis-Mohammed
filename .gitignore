@@ -1,0 +1,4 @@
+data/*.fasta
+data/*.fasta.gz
+data/*.gff
+data/*.gff.gz
