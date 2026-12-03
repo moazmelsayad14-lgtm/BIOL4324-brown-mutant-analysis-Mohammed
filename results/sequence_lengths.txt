@@ -1,0 +1,6 @@
+Reference bw length:
+10695
+Wild-type length:
+699
+Mutant length:
+7833
